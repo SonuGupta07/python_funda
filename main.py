@@ -1,6 +1,6 @@
 # this is second change by me
 #variable in python 
-#varialbe name must start with a letter or an underscore
+#varialbe name must sonu this side with a letter or an underscore
 #variable name can only contain alpha-numeric character and underscore
 #and also the variable name is case sensitive
 #naming variable is called identifier
