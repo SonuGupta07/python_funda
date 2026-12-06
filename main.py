@@ -5,7 +5,7 @@
 #and also the variable name is case sensitive
 #naming variable is called identifier
 #inbuilt keyword can't be used as identifiers
-# there is two types of memory stack and heap in python the variable are going to store in stack the object store in the heap memory
+
 #by the help of id function we can get the address of the variable and object in memory
 x = 5
 print(id(x))
