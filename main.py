@@ -36,6 +36,7 @@ print(a)
 #none
 n = None 
 print(type(n))
+#hii this is sonu gupta
 #input function 
 # name = input()
 # print(name)
